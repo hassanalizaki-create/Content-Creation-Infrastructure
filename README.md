@@ -25,7 +25,7 @@
 
 ## إزاي تبدأ في ٣ خطوات
 
-**١) نزّل المستودع** (حط رابط المستودع بتاعك مكان `REPO-URL`):
+**١) نزّل المستودع:**
 
 ```bash
 git clone https://github.com/hassanalizaki-create/Content-Creation-Infrastructure.git
