@@ -48,7 +48,7 @@
 ## المتطلبات
 
 ```bash
-# Ollama من موقعه الرسمي: https://ollama.com/download
+# Ollama from its official site: https://ollama.com/download
 ollama pull qwen3:4b
 pip install trafilatura markitdown
 ```
