@@ -1,0 +1,42 @@
+# مخرجات التشغيل
+output/
+out/
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.ass
+
+# موديلات وأوزان (حجمها كبير — متترفعش)
+models/
+*.onnx
+*.onnx.json
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.bin
+
+# بيئات بايثون
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# أسرار ومحلي
+.env
+.env.*
+secrets/
+*.key
+*.token
+
+# نظام
+.DS_Store
+Thumbs.db
+
+# تحقق
