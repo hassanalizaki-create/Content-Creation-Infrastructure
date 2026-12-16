@@ -9,7 +9,7 @@
 **المخرَج:** فيديو ٩:١٦ بصوت عربي وترجمة محروقة ومشاهد ثابتة/بطاقات نصية.
 
 ```bash
-# ٠) مجلد الشغل
+# 0) working folders
 mkdir -p project/voice project/scenes output
 
 # ١) فكرة → بريف وسكريبت
@@ -48,7 +48,7 @@ bash Visuals/templates/02_thumbnail_export.sh project/scenes/01.png
 **المخرَج:** تسجيل خام طويل → فيديو مقصوص بصوت نضيف وترجمة.
 
 ```bash
-# ١) قص السكتات والأجزاء الميتة تلقائيًا
+# 1) cut silences and dead air
 bash Video_Automation/templates/03_silence_cut.sh raw/take01.mp4
 
 # ٢) تنضيف الصوت
@@ -71,7 +71,7 @@ bash Video_Automation/templates/02_burn_subs.sh output/take01_clean.mp4 output/t
 ## الوصفة ٣: مقطع طويل → شورتس ٩:١٦
 
 ```bash
-# ١) تفريغ الفيديو الطويل عشان تلاقي أقوى اللحظات
+# 1) transcribe the long video to find the best moments
 bash Audio/templates/02_transcribe.sh long.mp4
 
 # ٢) اختار المقاطع من الـSRT واكتب أوقاتها في clips.txt (سطر لكل مقطع: 00:02:15 00:03:02)
@@ -90,7 +90,7 @@ for f in output/short_*.mp4; do bash Audio/templates/02_transcribe.sh "$f"; done
 ## الوصفة ٤: ترجمة فيديو موجود للعربي أو منه
 
 ```bash
-# ١) تفريغ بالتوقيت الدقيق
+# 1) transcribe with accurate timing
 bash Audio/templates/02_transcribe.sh video.mp4
 
 # ٢) ترجمة ملف الترجمة (ar أو en)

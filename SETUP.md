@@ -77,7 +77,7 @@ ollama run qwen3:4b "اكتب لي ٥ أفكار فيديو عن تنظيم ال
 ## ٥) موديلات Whisper (أول مرة بس)
 
 ```bash
-# تفريغ سريع بالعربي — الموديل بينزل تلقائي أول مرة
+# quick Arabic transcription - the model downloads on first run
 faster-whisper voice.wav --model small --language ar --output_format srt
 ```
 
@@ -88,7 +88,7 @@ faster-whisper voice.wav --model small --language ar --output_format srt
 ## ٦) صوت Piper العربي
 
 ```bash
-# نزّل ملفات الصوت العربي مرة واحدة (من صفحة المشروع على Hugging Face)
+# download the Arabic voice files once (from the project page on Hugging Face)
 mkdir -p ~/.local/share/piper-voices && cd ~/.local/share/piper-voices
 # الملفات المطلوبة لصوت ar_JO-kareem-medium:
 #   ar_JO-kareem-medium.onnx

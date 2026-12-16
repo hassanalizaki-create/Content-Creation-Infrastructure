@@ -25,17 +25,29 @@
 
 ## إزاي تبدأ في ٣ خطوات
 
+**١) نزّل المستودع** (حط رابط المستودع بتاعك مكان `REPO-URL`):
+
 ```bash
-# ١) نزّل المستودع
-git clone <رابط-المستودع>
+git clone https://github.com/hassanalizaki-create/Content-Creation-Infrastructure.git
 cd Content-Creation-Infrastructure
+```
 
-# ٢) جهّز البيئة مرة واحدة (Python + FFmpeg) — التفاصيل في SETUP.md
-python3 -m venv .venv && source .venv/bin/activate
+**٢) جهّز البيئة مرة واحدة** (Python + FFmpeg — التفاصيل في SETUP.md):
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install faster-whisper rembg moviepy
-# FFmpeg: sudo apt install ffmpeg   (لينكس)  |  winget install Gyan.FFmpeg  (ويندوز)
+```
 
-# ٣) جرّب أسرع قالب: نص → تعليق صوتي
+```bash
+sudo apt install ffmpeg        # لينكس
+winget install Gyan.FFmpeg     # ويندوز
+```
+
+**٣) جرّب أسرع قالب: نص → تعليق صوتي**
+
+```bash
 bash Audio/templates/01_tts_piper.sh script.txt output/voice.wav
 ```
 
@@ -68,7 +80,7 @@ bash Audio/templates/01_tts_piper.sh script.txt output/voice.wav
 **إزاي بيشتغلوا مع بعض:** Ollama هو الدماغ. Trafilatura/Crawl4AI بيجيبوا له المادة الخام من النت. MarkItDown بيحوّل أي ملف عندك لنص. Fabric بيدي الصيغة الجاهزة للسؤال. SearXNG بديل بحث محلي لو مش عايز تستخدم جوجل.
 
 ```bash
-# مثال: مادة خام → ملخص
+# example: raw material -> summary
 trafilatura -u "https://example.com/article" > notes.md
 ollama run qwen3:8b "لخّص الملاحظات دي في ١٠ نقاط، وبعدين اقترح ٣ أفكار فيديو: $(cat notes.md)"
 ```
